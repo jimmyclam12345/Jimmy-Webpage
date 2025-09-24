@@ -1,0 +1,41 @@
+h1 {
+	color: blue;
+	text-align:center;
+}
+
+h5 {
+
+	text-align:center;
+}
+
+body {
+	background-color: green;
+}
+
+div {
+	display:flex;
+	bacground-color:red;
+	width: 1000px;
+	margen: 0 auto;
+	padding: 20px;
+	border- radius: 12px;
+	front-family:  "abadi" ,arial,sans-serifi,
+}
+
+button {
+	display: block;
+	margen: 20px: auto;
+	padding: 20px;
+	border: radius: 35pc;
+	cursor: pointer;
+}
+button {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color:
+}
+
+
+
